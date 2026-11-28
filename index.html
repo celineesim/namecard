@@ -38,7 +38,7 @@ body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15p
 h1{font-family:var(--display);font-weight:500;font-size:34px;letter-spacing:.04em;line-height:1.05;margin:0;text-wrap:balance}
 .role{font-family:var(--display);font-size:18px;color:var(--gold-ink);margin-top:6px;font-weight:400}
 .rnf{font-size:12px;color:var(--muted);letter-spacing:.06em;margin-top:4px;font-variant-numeric:tabular-nums}
-.intro{padding:16px 24px 0;color:var(--muted);margin:0;max-width:62ch}
+.intro{padding:10px 24px 0;color:var(--muted);margin:0;max-width:62ch}
 .feat{display:grid;grid-template-columns:84px 1fr;gap:10px;align-items:baseline;margin:10px 24px 0;font-size:13px;color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);padding-bottom:12px}
 .feat span{font-family:var(--display);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);flex:none}
 .feat:hover,.feat:focus-visible{color:var(--gold-ink);outline:none}
@@ -50,6 +50,13 @@ h1{font-family:var(--display);font-weight:500;font-size:34px;letter-spacing:.04e
 .cta{display:block;margin:12px 24px 0;text-align:center;text-decoration:none;background:var(--ink);color:var(--surface);
   font-family:var(--display);font-weight:500;letter-spacing:.06em;font-size:15px;padding:14px;border-radius:14px}
 .cta:hover,.cta:focus-visible{background:var(--gold-ink);outline:none}
+.tagline{padding:18px 24px 0;margin:0;font-family:var(--display);font-weight:500;font-size:22px;line-height:1.25;color:var(--ink);text-wrap:balance}
+.tagline em{font-style:normal;color:var(--gold-ink)}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:28px 1fr;gap:10px;align-items:start}
+.steps .n{width:28px;height:28px;border-radius:50%;background:var(--gold-soft);color:var(--gold-ink);font:600 13px var(--display);display:grid;place-items:center}
+.steps b{display:block;font-weight:600;font-size:14px}
+.steps span.t{font-size:13px;color:var(--muted);line-height:1.45}
 .sec{padding:24px 24px 0}
 .label{font-family:var(--display);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
 .list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
@@ -90,6 +97,7 @@ footer p b{color:var(--ink);font-weight:600}
     <div class="rnf">RNF No. CSY300926263</div>
   </div>
 
+  <p class="tagline">Money stuff, <em>made simple.</em></p>
   <p class="intro">Formerly with J.P. Morgan's Commercial &amp; Investment Bank in Singapore. I help individuals and families plan their protection, savings and retirement with clear, unbiased options.</p>
   <div class="feat"><span>Education</span>SMU, Bachelor of Business Management (Finance). Awarded the SMU Merit Scholarship</div>
 
@@ -106,6 +114,15 @@ footer p b{color:var(--ink);font-weight:600}
     <div class="tags">
       <span>Life &amp; critical illness</span><span>Hospital &amp; medical</span><span>Retirement planning</span><span>Savings &amp; investments</span><span>Legacy planning</span><span>Wills &amp; LPAs</span>
     </div>
+  </section>
+
+  <section class="sec">
+    <h2 class="label">What a first meeting looks like</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><span class="t"><b>We chat</b>About 45 minutes over coffee, at a caf&eacute; or your home. You tell me what matters to you.</span></li>
+      <li><span class="n">2</span><span class="t"><b>I do the homework</b>I review your current plans and look at options that fit your goals and budget.</span></li>
+      <li><span class="n">3</span><span class="t"><b>We go through it together</b>I explain the options in plain English. You decide in your own time, with no pressure.</span></li>
+    </ol>
   </section>
 
   <section class="sec">
